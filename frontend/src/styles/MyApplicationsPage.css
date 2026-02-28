@@ -1,0 +1,377 @@
+.applications-page-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe 0%, #ddd6fe 100%);
+  padding: 30px 20px;
+}
+
+.applications-header {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.applications-header h1 {
+  font-size: 32px;
+  color: #1F2937;
+  margin: 0;
+}
+
+.back-btn {
+  background: #6B7280;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.back-btn:hover {
+  background: #4B5563;
+  transform: translateY(-2px);
+}
+
+.stats-container {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+  border-left: 4px solid #667eea;
+}
+
+.stat-card.all {
+  border-left-color: #667eea;
+}
+
+.stat-card.pending {
+  border-left-color: #6B7280;
+}
+
+.stat-card.success {
+  border-left-color: #10B981;
+}
+
+.stat-card.shortlisted {
+  border-left-color: #F59E0B;
+}
+
+.stat-card.rejected {
+  border-left-color: #EF4444;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(102, 126, 234, 0.3);
+}
+
+.stat-icon {
+  font-size: 36px;
+  line-height: 1;
+}
+
+.stat-content h3 {
+  margin: 0 0 5px 0;
+  color: #6B7280;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1F2937;
+}
+
+.filter-tabs {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  display: flex;
+  gap: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  flex-wrap: wrap;
+}
+
+.filter-tabs button {
+  flex: 1;
+  min-width: 120px;
+  padding: 12px 16px;
+  border: 2px solid transparent;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6B7280;
+  transition: all 0.3s;
+}
+
+.filter-tabs button:hover {
+  background: #F3F4F6;
+}
+
+.filter-tabs button.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.applications-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.no-applications {
+  background: white;
+  border-radius: 15px;
+  padding: 60px 20px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.no-applications-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.no-applications h3 {
+  color: #1F2937;
+  margin-bottom: 10px;
+}
+
+.no-applications p {
+  color: #6B7280;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.browse-jobs-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.browse-jobs-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.5);
+}
+
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.application-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #6B7280;
+  transition: all 0.3s;
+}
+
+.application-card.accepted {
+  border-left-color: #10B981;
+  background: linear-gradient(to right, #F0FDF4 0%, white 20%);
+}
+
+.application-card.rejected {
+  border-left-color: #EF4444;
+  background: linear-gradient(to right, #FEF2F2 0%, white 20%);
+}
+
+.application-card.shortlisted {
+  border-left-color: #F59E0B;
+  background: linear-gradient(to right, #FFFBEB 0%, white 20%);
+}
+
+.application-card:hover {
+  box-shadow: 0 8px 30px rgba(102, 126, 234, 0.2);
+  transform: translateY(-2px);
+}
+
+.application-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.job-title {
+  color: #1F2937;
+  margin: 0;
+  font-size: 20px;
+}
+
+.status-badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.application-details {
+  background: #F9FAFB;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row .label {
+  color: #6B7280;
+  font-weight: 600;
+}
+
+.detail-row .value {
+  color: #1F2937;
+}
+
+.application-actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.view-job-btn {
+  flex: 1;
+  min-width: 150px;
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.view-job-btn:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+}
+
+.rate-btn {
+  flex: 1;
+  min-width: 150px;
+  background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%);
+  color: #1F2937;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  transition: all 0.3s;
+  box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);
+}
+
+.rate-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(251, 191, 36, 0.4);
+}
+
+.success-message {
+  background: #D1FAE5;
+  color: #065F46;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-weight: 600;
+  border-left: 4px solid #10B981;
+}
+
+.info-message {
+  background: #FEF3C7;
+  color: #92400E;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-weight: 600;
+  border-left: 4px solid #F59E0B;
+}
+
+.loading {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 24px;
+  color: #667eea;
+}
+
+@media (max-width: 768px) {
+  .applications-header h1 {
+    font-size: 24px;
+  }
+  
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .filter-tabs {
+    flex-direction: column;
+  }
+  
+  .filter-tabs button {
+    width: 100%;
+  }
+  
+  .application-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .application-actions {
+    flex-direction: column;
+  }
+  
+  .view-job-btn,
+  .rate-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,14 @@
+🚀 Server listening on port 4000
+GET /api/notifications/unread-count
+✅ MySQL connected
+✅ Database initialized successfully
+✅ MySQL connected
+GET /api/notifications/unread-count
+✅ MySQL connected
+GET /api/notifications/unread-count
+✅ MySQL connected
+GET /api/locations/states
+GET /api/notifications/unread-count
+✅ MySQL connected
+GET /api/notifications/unread-count
+✅ MySQL connected
